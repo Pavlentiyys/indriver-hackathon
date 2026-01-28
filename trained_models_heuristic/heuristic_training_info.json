@@ -1,0 +1,12 @@
+{
+  "final_epoch": 8,
+  "best_val_loss": 0.40816107839345933,
+  "train_dataset_size": 1776,
+  "val_dataset_size": 76,
+  "final_train_loss": 0.1122150846048015,
+  "final_val_loss": 0.48764666765928266,
+  "final_train_acc_clean": 99.66216216216216,
+  "final_train_acc_damage": 97.12837837837837,
+  "final_val_acc_clean": 100.0,
+  "final_val_acc_damage": 84.21052631578948
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "image_file": "1200x900-17-_jpg.rf.2719e65b2b886739237a7927acdd7f5f.jpg",
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.6879390478134155
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.6879390478134155
+    },
+    "raw_prediction": "dirty_damaged",
+    "class_probabilities": {
+      "clean_intact": 0.10087224841117859,
+      "clean_damaged": 0.14279812574386597,
+      "dirty_intact": 0.06839048862457275,
+      "dirty_damaged": 0.6879390478134155
+    }
+  },
+  {
+    "image_file": "1200x900-18-_jpg.rf.d81a0bffe53ef5910ca270aa77890650.jpg",
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.6133573055267334
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.6133573055267334
+    },
+    "raw_prediction": "dirty_damaged",
+    "class_probabilities": {
+      "clean_intact": 0.104988232254982,
+      "clean_damaged": 0.1917358934879303,
+      "dirty_intact": 0.0899185985326767,
+      "dirty_damaged": 0.6133573055267334
+    }
+  },
+  {
+    "image_file": "1200x900-24-_jpg.rf.2d748b402e7d54705d643f2784137789.jpg",
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.644568145275116
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.644568145275116
+    },
+    "raw_prediction": "dirty_damaged",
+    "class_probabilities": {
+      "clean_intact": 0.1279696226119995,
+      "clean_damaged": 0.13944178819656372,
+      "dirty_intact": 0.08802046626806259,
+      "dirty_damaged": 0.644568145275116
+    }
+  },
+  {
+    "image_file": "1200x900n-3-_jpg.rf.8d57ec1f6618356221cb481654c3ddbc.jpg",
+    "cleanliness": {
+      "prediction": "clean",
+      "confidence": 0.4875890612602234
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.4875890612602234
+    },
+    "raw_prediction": "clean_damaged",
+    "class_probabilities": {
+      "clean_intact": 0.12782657146453857,
+      "clean_damaged": 0.4875890612602234,
+      "dirty_intact": 0.10033109784126282,
+      "dirty_damaged": 0.2842532992362976
+    }
+  },
+  {
+    "image_file": "1539868278119653349_jpg.rf.968f6b3a1831a77cf08ce2fb9107e308.jpg",
+    "cleanliness": {
+      "prediction": "clean",
+      "confidence": 0.3976176977157593
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.3976176977157593
+    },
+    "raw_prediction": "clean_damaged",
+    "class_probabilities": {
+      "clean_intact": 0.125953808426857,
+      "clean_damaged": 0.3976176977157593,
+      "dirty_intact": 0.10182330012321472,
+      "dirty_damaged": 0.3746052384376526
+    }
+  },
+  {
+    "image_file": "1_jpg.rf.d20c15b757744c854464f6deb0c0a6e9.jpg",
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.47453057765960693
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.47453057765960693
+    },
+    "raw_prediction": "dirty_damaged",
+    "class_probabilities": {
+      "clean_intact": 0.14824439585208893,
+      "clean_damaged": 0.24378977715969086,
+      "dirty_intact": 0.13343529403209686,
+      "dirty_damaged": 0.47453057765960693
+    }
+  },
+  {
+    "image_file": "46db3a029388e6708ce9d945d96f06e1_jpg.rf.55442afba4d71d108132d4b3f4d9662a.jpg",
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.41762909293174744
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.41762909293174744
+    },
+    "raw_prediction": "dirty_damaged",
+    "class_probabilities": {
+      "clean_intact": 0.14519627392292023,
+      "clean_damaged": 0.34523025155067444,
+      "dirty_intact": 0.09194447845220566,
+      "dirty_damaged": 0.41762909293174744
+    }
+  },
+  {
+    "image_file": "mbe250_01_jpg.rf.3378d302e3fbc5ff0538674ad551fc85.jpg",
+    "cleanliness": {
+      "prediction": "clean",
+      "confidence": 0.4208751320838928
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.4208751320838928
+    },
+    "raw_prediction": "clean_damaged",
+    "class_probabilities": {
+      "clean_intact": 0.08081073313951492,
+      "clean_damaged": 0.4208751320838928,
+      "dirty_intact": 0.09434112161397934,
+      "dirty_damaged": 0.4039729833602905
+    }
+  },
+  {
+    "image_file": "PIC_01231-1024x768-1024x768_jpg.rf.079c5f8340a85339f9176132ba201ec5.jpg",
+    "cleanliness": {
+      "prediction": "clean",
+      "confidence": 0.4281992018222809
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.4281992018222809
+    },
+    "raw_prediction": "clean_damaged",
+    "class_probabilities": {
+      "clean_intact": 0.13012483716011047,
+      "clean_damaged": 0.4281992018222809,
+      "dirty_intact": 0.08709008991718292,
+      "dirty_damaged": 0.3545858561992645
+    }
+  },
+  {
+    "image_file": "vmaitina_0_jpg.rf.e03aa3ded78e65496a84a6552550a9e2.jpg",
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5665076375007629
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5665076375007629
+    },
+    "raw_prediction": "dirty_damaged",
+    "class_probabilities": {
+      "clean_intact": 0.14498081803321838,
+      "clean_damaged": 0.17394471168518066,
+      "dirty_intact": 0.11456682533025742,
+      "dirty_damaged": 0.5665076375007629
+    }
+  }
+]

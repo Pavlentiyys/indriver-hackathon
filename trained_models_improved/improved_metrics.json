@@ -1,0 +1,7 @@
+{
+  "best_val_loss": 0.43791121134667527,
+  "final_train_acc": 0.9681372549019608,
+  "final_val_acc": 0.925,
+  "total_epochs": 25,
+  "early_stopped": true
+}

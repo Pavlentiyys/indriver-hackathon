@@ -1,0 +1,19 @@
+{
+  "datasets_used": [
+    "car-scratch",
+    "car-scratch-and-dent",
+    "rust-and-scrach"
+  ],
+  "total_images": 1949,
+  "train_images": 1776,
+  "val_images": 76,
+  "test_images": 97,
+  "cleanliness_distribution": {
+    "dirty": 36,
+    "clean": 1913
+  },
+  "damage_distribution": {
+    "damaged": 894,
+    "intact": 1055
+  }
+}

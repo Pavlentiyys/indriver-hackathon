@@ -1,0 +1,1342 @@
+[
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.6003,
+      "probabilities": {
+        "dirty": 0.6003,
+        "clean": 0.3997
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5636,
+      "probabilities": {
+        "damaged": 0.5636,
+        "intact": 0.4364
+      }
+    },
+    "overall_confidence": 0.582,
+    "image_file": "102_jpg.rf.790adf662bf32b30172ff6691fe5b0a5.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5636,
+      "probabilities": {
+        "dirty": 0.5636,
+        "clean": 0.4364
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5361,
+      "probabilities": {
+        "damaged": 0.5361,
+        "intact": 0.4639
+      }
+    },
+    "overall_confidence": 0.5499,
+    "image_file": "105_jpg.rf.5c6acec0d9e543869c2003c00845d935.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5432,
+      "probabilities": {
+        "dirty": 0.5432,
+        "clean": 0.4568
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5786,
+      "probabilities": {
+        "damaged": 0.5786,
+        "intact": 0.4214
+      }
+    },
+    "overall_confidence": 0.5609,
+    "image_file": "109_jpg.rf.13ba0994cd49075994bcf57e091ab37c.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5758,
+      "probabilities": {
+        "dirty": 0.5758,
+        "clean": 0.4242
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5518,
+      "probabilities": {
+        "damaged": 0.5518,
+        "intact": 0.4482
+      }
+    },
+    "overall_confidence": 0.5638,
+    "image_file": "129-Small-Car-Dent-Photos-Free_jpg.rf.b5e8daa9b54a82c643d2baa4eabddf40.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5726,
+      "probabilities": {
+        "dirty": 0.5726,
+        "clean": 0.4274
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5807,
+      "probabilities": {
+        "damaged": 0.5807,
+        "intact": 0.4193
+      }
+    },
+    "overall_confidence": 0.5766,
+    "image_file": "140_jpg.rf.f848179014817c16a898753f08dbf5ca.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5574,
+      "probabilities": {
+        "dirty": 0.5574,
+        "clean": 0.4426
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5561,
+      "probabilities": {
+        "damaged": 0.5561,
+        "intact": 0.4439
+      }
+    },
+    "overall_confidence": 0.5568,
+    "image_file": "157_jpg.rf.72bf7cd8121868743b8807cf899737ce.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5839,
+      "probabilities": {
+        "dirty": 0.5839,
+        "clean": 0.4161
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5547,
+      "probabilities": {
+        "damaged": 0.5547,
+        "intact": 0.4453
+      }
+    },
+    "overall_confidence": 0.5693,
+    "image_file": "158_jpg.rf.569b377e9cb45f42ffd2909eefa98615.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5676,
+      "probabilities": {
+        "dirty": 0.5676,
+        "clean": 0.4324
+      }
+    },
+    "damage": {
+      "prediction": "intact",
+      "confidence": 0.5012,
+      "probabilities": {
+        "damaged": 0.4988,
+        "intact": 0.5012
+      }
+    },
+    "overall_confidence": 0.5344,
+    "image_file": "16_jpg.rf.0e7601dfed9afbb22c1aaf18e64eee66.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5618,
+      "probabilities": {
+        "dirty": 0.5618,
+        "clean": 0.4382
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5017,
+      "probabilities": {
+        "damaged": 0.5017,
+        "intact": 0.4983
+      }
+    },
+    "overall_confidence": 0.5317,
+    "image_file": "198_jpg.rf.4eff75e6d6f55f7c8a5470dc8563447c.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5526,
+      "probabilities": {
+        "dirty": 0.5526,
+        "clean": 0.4474
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5927,
+      "probabilities": {
+        "damaged": 0.5927,
+        "intact": 0.4073
+      }
+    },
+    "overall_confidence": 0.5726,
+    "image_file": "1_jpg.rf.d88a1a625a5e443151952251f5b1bfe4.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5807,
+      "probabilities": {
+        "dirty": 0.5807,
+        "clean": 0.4193
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5062,
+      "probabilities": {
+        "damaged": 0.5062,
+        "intact": 0.4938
+      }
+    },
+    "overall_confidence": 0.5434,
+    "image_file": "204_101_20_000d2787-b332-459e-94d5-7b115b79e9e4_jpg.rf.708a23d91ca0c0b28eed01b642133b16.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5683,
+      "probabilities": {
+        "dirty": 0.5683,
+        "clean": 0.4317
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5186,
+      "probabilities": {
+        "damaged": 0.5186,
+        "intact": 0.4814
+      }
+    },
+    "overall_confidence": 0.5435,
+    "image_file": "204_101_20_002f6ebe-3473-458a-ab18-cb51d8cdeee5_jpg.rf.712d2612c754990ebf50575834b7095e.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.52,
+      "probabilities": {
+        "dirty": 0.52,
+        "clean": 0.48
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5431,
+      "probabilities": {
+        "damaged": 0.5431,
+        "intact": 0.4569
+      }
+    },
+    "overall_confidence": 0.5316,
+    "image_file": "204_101_20_007e503b-2ee9-485c-97c7-b005b7924871_JPG_jpg.rf.42ae22d64456c4a7409831a22c0f5679.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5261,
+      "probabilities": {
+        "dirty": 0.5261,
+        "clean": 0.4739
+      }
+    },
+    "damage": {
+      "prediction": "intact",
+      "confidence": 0.5334,
+      "probabilities": {
+        "damaged": 0.4666,
+        "intact": 0.5334
+      }
+    },
+    "overall_confidence": 0.5298,
+    "image_file": "204_101_20_008ea639-5e86-4768-8c53-34a56812926b_jpeg_jpg.rf.fa2a7295d440354a5fed4d64bdf3df9c.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5108,
+      "probabilities": {
+        "dirty": 0.5108,
+        "clean": 0.4892
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5099,
+      "probabilities": {
+        "damaged": 0.5099,
+        "intact": 0.4901
+      }
+    },
+    "overall_confidence": 0.5103,
+    "image_file": "204_101_20_00a36e27-6f63-4965-bb71-9312f03d9db6_jpg.rf.7af94d5188465f2e63603fe81ccd95bb.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5108,
+      "probabilities": {
+        "dirty": 0.5108,
+        "clean": 0.4892
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5006,
+      "probabilities": {
+        "damaged": 0.5006,
+        "intact": 0.4994
+      }
+    },
+    "overall_confidence": 0.5057,
+    "image_file": "204_101_20_00b65b98-7c79-4228-a42f-445b6745ac04_JPG_jpg.rf.317da03806292fc5bbf3e807763d6af1.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5842,
+      "probabilities": {
+        "dirty": 0.5842,
+        "clean": 0.4158
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5207,
+      "probabilities": {
+        "damaged": 0.5207,
+        "intact": 0.4793
+      }
+    },
+    "overall_confidence": 0.5524,
+    "image_file": "204_101_20_00c10ddb-7d61-4088-91eb-ddfc2d8d798e_jpg.rf.9d05b570f0327c9a7f681ed59ac7a9b5.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5532,
+      "probabilities": {
+        "dirty": 0.5532,
+        "clean": 0.4468
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5287,
+      "probabilities": {
+        "damaged": 0.5287,
+        "intact": 0.4713
+      }
+    },
+    "overall_confidence": 0.541,
+    "image_file": "204_101_20_00c61c51-fcdc-49eb-8f96-5c8fe318bb24_jpg.rf.a67718e54bc209aaeb662a33636f1173.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5513,
+      "probabilities": {
+        "dirty": 0.5513,
+        "clean": 0.4487
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5196,
+      "probabilities": {
+        "damaged": 0.5196,
+        "intact": 0.4804
+      }
+    },
+    "overall_confidence": 0.5354,
+    "image_file": "204_101_20_00f140c8-17a8-4205-a252-7ea23dfb6020_jpg.rf.c102623b7f79022781c0bd0841cd4042.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5324,
+      "probabilities": {
+        "dirty": 0.5324,
+        "clean": 0.4676
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5135,
+      "probabilities": {
+        "damaged": 0.5135,
+        "intact": 0.4865
+      }
+    },
+    "overall_confidence": 0.523,
+    "image_file": "204_101_20_00f26aa0-eb02-4394-8526-85e5cfdfa32b_jpg.rf.8e83644d51b00f319aa24fa0d801e20c.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5632,
+      "probabilities": {
+        "dirty": 0.5632,
+        "clean": 0.4368
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5092,
+      "probabilities": {
+        "damaged": 0.5092,
+        "intact": 0.4908
+      }
+    },
+    "overall_confidence": 0.5362,
+    "image_file": "204_101_20_00fce82b-2867-43fd-bdb5-33b9417ebb6b_jpg.rf.b13e59a13ab72f391ce8614131ec2070.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5307,
+      "probabilities": {
+        "dirty": 0.5307,
+        "clean": 0.4693
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5015,
+      "probabilities": {
+        "damaged": 0.5015,
+        "intact": 0.4985
+      }
+    },
+    "overall_confidence": 0.5161,
+    "image_file": "204_101_20_00fe2010-05fe-4b1c-a097-0d51f615d173_jpg.rf.1efc2e37bfe2d3e8449b9bfb1cc82cd6.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "clean",
+      "confidence": 0.507,
+      "probabilities": {
+        "dirty": 0.493,
+        "clean": 0.507
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5373,
+      "probabilities": {
+        "damaged": 0.5373,
+        "intact": 0.4627
+      }
+    },
+    "overall_confidence": 0.5222,
+    "image_file": "204_101_20_00fea0a2-e7a6-4452-a253-7bc7b9733c55_jpg.rf.e2fed2fa7f85aaf681ec2f5c2715fa1a.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.505,
+      "probabilities": {
+        "dirty": 0.505,
+        "clean": 0.495
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5203,
+      "probabilities": {
+        "damaged": 0.5203,
+        "intact": 0.4797
+      }
+    },
+    "overall_confidence": 0.5126,
+    "image_file": "204_101_20_01aa468d-3535-4810-808b-69ddb368acad_jpg.rf.aa5d76e8cf81aeeb213b4ac468d95f3f.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5349,
+      "probabilities": {
+        "dirty": 0.5349,
+        "clean": 0.4651
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5174,
+      "probabilities": {
+        "damaged": 0.5174,
+        "intact": 0.4826
+      }
+    },
+    "overall_confidence": 0.5262,
+    "image_file": "204_101_20_01b1df0c-5039-4921-af80-4f28cb411ca4_jpg.rf.7849ca0e74a19016eb216ec176b4bf9d.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5705,
+      "probabilities": {
+        "dirty": 0.5705,
+        "clean": 0.4295
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5191,
+      "probabilities": {
+        "damaged": 0.5191,
+        "intact": 0.4809
+      }
+    },
+    "overall_confidence": 0.5448,
+    "image_file": "204_101_20_01b93b75-78e3-4187-a1f4-51b678dc813e_jpg.rf.d2288fb86e4764d0915dee114d483874.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5693,
+      "probabilities": {
+        "dirty": 0.5693,
+        "clean": 0.4307
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5191,
+      "probabilities": {
+        "damaged": 0.5191,
+        "intact": 0.4809
+      }
+    },
+    "overall_confidence": 0.5442,
+    "image_file": "204_101_20_01da534f-1e02-4438-92ad-95a76fd8100c_jpg.rf.5d5d7b857c4d1c04d62ec1032872d57c.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5172,
+      "probabilities": {
+        "dirty": 0.5172,
+        "clean": 0.4828
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.522,
+      "probabilities": {
+        "damaged": 0.522,
+        "intact": 0.478
+      }
+    },
+    "overall_confidence": 0.5196,
+    "image_file": "204_101_20_01e31c5c-8cbc-4139-9415-c2b3d3aa7c84_jpg.rf.78ad3f3e60eed1888ef3d73077dc8920.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5466,
+      "probabilities": {
+        "dirty": 0.5466,
+        "clean": 0.4534
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5155,
+      "probabilities": {
+        "damaged": 0.5155,
+        "intact": 0.4845
+      }
+    },
+    "overall_confidence": 0.5311,
+    "image_file": "204_101_20_01ee8ebd-f0d6-4547-a53d-e7134269b7cb_jpg.rf.fccba798fd6680ec0ff04d91f048592e.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5393,
+      "probabilities": {
+        "dirty": 0.5393,
+        "clean": 0.4607
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5341,
+      "probabilities": {
+        "damaged": 0.5341,
+        "intact": 0.4659
+      }
+    },
+    "overall_confidence": 0.5367,
+    "image_file": "204_101_20_01f5881c-19d3-4454-af0a-1e18dd6af3c6_JPG_jpg.rf.23f5f9cb00f7cf20259c42bd2e531111.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5785,
+      "probabilities": {
+        "dirty": 0.5785,
+        "clean": 0.4215
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5436,
+      "probabilities": {
+        "damaged": 0.5436,
+        "intact": 0.4564
+      }
+    },
+    "overall_confidence": 0.5611,
+    "image_file": "204_101_20_01fc566e-769c-4252-9164-342afd965b51_jpg.rf.1959add13e72495ea4de3ee4cbab90b6.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5878,
+      "probabilities": {
+        "dirty": 0.5878,
+        "clean": 0.4122
+      }
+    },
+    "damage": {
+      "prediction": "intact",
+      "confidence": 0.5131,
+      "probabilities": {
+        "damaged": 0.4869,
+        "intact": 0.5131
+      }
+    },
+    "overall_confidence": 0.5505,
+    "image_file": "204_101_20_02aff5a6-0a7d-44d2-b016-08cad7838ccb_JPG_jpg.rf.ddb91ea930f6e63842e497a4693ab269.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5739,
+      "probabilities": {
+        "dirty": 0.5739,
+        "clean": 0.4261
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5369,
+      "probabilities": {
+        "damaged": 0.5369,
+        "intact": 0.4631
+      }
+    },
+    "overall_confidence": 0.5554,
+    "image_file": "204_101_20_02b69e9d-f4ea-4f66-99c2-05496c6c32df_jpg.rf.a860db1690452d60584a9f541897bc3a.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5593,
+      "probabilities": {
+        "dirty": 0.5593,
+        "clean": 0.4407
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5418,
+      "probabilities": {
+        "damaged": 0.5418,
+        "intact": 0.4582
+      }
+    },
+    "overall_confidence": 0.5506,
+    "image_file": "204_101_20_02c847b9-ac0a-4f75-a538-bf3cbf19b272_jpg.rf.9e34b4694e89eb6aba4859f406c52197.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5945,
+      "probabilities": {
+        "dirty": 0.5945,
+        "clean": 0.4055
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5496,
+      "probabilities": {
+        "damaged": 0.5496,
+        "intact": 0.4504
+      }
+    },
+    "overall_confidence": 0.572,
+    "image_file": "204_101_20_02d0f858-e251-4141-8ef8-56ed9d57207b_jpg.rf.36bd89217a11fb9648fa3bb62402d5a7.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5589,
+      "probabilities": {
+        "dirty": 0.5589,
+        "clean": 0.4411
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5257,
+      "probabilities": {
+        "damaged": 0.5257,
+        "intact": 0.4743
+      }
+    },
+    "overall_confidence": 0.5423,
+    "image_file": "204_101_20_02d2cbcd-9452-4a2a-85ac-8e64857e014f_jpg.rf.7a29b38429ce923cb999a5606369aa3c.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.537,
+      "probabilities": {
+        "dirty": 0.537,
+        "clean": 0.463
+      }
+    },
+    "damage": {
+      "prediction": "intact",
+      "confidence": 0.5213,
+      "probabilities": {
+        "damaged": 0.4787,
+        "intact": 0.5213
+      }
+    },
+    "overall_confidence": 0.5292,
+    "image_file": "204_101_20_02da00a3-df4a-44cb-ad2c-d7ff47772b12_jpg.rf.b0974412f73b13634156436081d60c24.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5362,
+      "probabilities": {
+        "dirty": 0.5362,
+        "clean": 0.4638
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5404,
+      "probabilities": {
+        "damaged": 0.5404,
+        "intact": 0.4596
+      }
+    },
+    "overall_confidence": 0.5383,
+    "image_file": "204_101_20_02efa688-748d-4686-824f-b7e958b428f5_jpg.rf.2e60b44fa9b1b3f6cc7428fbcfc0b136.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5144,
+      "probabilities": {
+        "dirty": 0.5144,
+        "clean": 0.4856
+      }
+    },
+    "damage": {
+      "prediction": "intact",
+      "confidence": 0.508,
+      "probabilities": {
+        "damaged": 0.492,
+        "intact": 0.508
+      }
+    },
+    "overall_confidence": 0.5112,
+    "image_file": "204_101_20_02f427d4-d1d9-4bf3-98ba-f0634af59400_jpg.rf.783cf772c93ca4a7c8962f6ae4718e7a.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5523,
+      "probabilities": {
+        "dirty": 0.5523,
+        "clean": 0.4477
+      }
+    },
+    "damage": {
+      "prediction": "intact",
+      "confidence": 0.5108,
+      "probabilities": {
+        "damaged": 0.4892,
+        "intact": 0.5108
+      }
+    },
+    "overall_confidence": 0.5315,
+    "image_file": "204_101_20_03b86704-57d3-4dc8-b527-e3e107fa5bbc_jpg.rf.0d97bca92d69d555d93301943dd447e5.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5208,
+      "probabilities": {
+        "dirty": 0.5208,
+        "clean": 0.4792
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5092,
+      "probabilities": {
+        "damaged": 0.5092,
+        "intact": 0.4908
+      }
+    },
+    "overall_confidence": 0.515,
+    "image_file": "204_101_20_03d473c9-7328-43eb-9e89-6dc52bb6ca4a_jpg.rf.b3662d65303fbdc945efc4ca015f8e9e.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5786,
+      "probabilities": {
+        "dirty": 0.5786,
+        "clean": 0.4214
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5341,
+      "probabilities": {
+        "damaged": 0.5341,
+        "intact": 0.4659
+      }
+    },
+    "overall_confidence": 0.5563,
+    "image_file": "204_101_20_03dd7f3c-e0d3-4b7a-8ba0-93858bd4ade6_jpg.rf.dbb5ce0fb546f808aebe2db2cd94b99d.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5426,
+      "probabilities": {
+        "dirty": 0.5426,
+        "clean": 0.4574
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5032,
+      "probabilities": {
+        "damaged": 0.5032,
+        "intact": 0.4968
+      }
+    },
+    "overall_confidence": 0.5229,
+    "image_file": "204_101_20_04b0299c-feb6-4c8c-9fc3-23b6a86024c5_jpg.rf.f79b258f8d450520da4b6d3d5b382ab7.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5725,
+      "probabilities": {
+        "dirty": 0.5725,
+        "clean": 0.4275
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5077,
+      "probabilities": {
+        "damaged": 0.5077,
+        "intact": 0.4923
+      }
+    },
+    "overall_confidence": 0.5401,
+    "image_file": "204_101_20_05ee42fb-6577-4a6c-b3f4-68c9d032205a_jpg.rf.b95e0d635827386571da73241fb82f52.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5874,
+      "probabilities": {
+        "dirty": 0.5874,
+        "clean": 0.4126
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5239,
+      "probabilities": {
+        "damaged": 0.5239,
+        "intact": 0.4761
+      }
+    },
+    "overall_confidence": 0.5556,
+    "image_file": "204_101_20_06d25a37-9865-4009-a4a1-1530c37fd67d_jpg.rf.00da17e72b89d50b270ed503c2a79b06.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5905,
+      "probabilities": {
+        "dirty": 0.5905,
+        "clean": 0.4095
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5283,
+      "probabilities": {
+        "damaged": 0.5283,
+        "intact": 0.4717
+      }
+    },
+    "overall_confidence": 0.5594,
+    "image_file": "204_101_20_06d72405-06b8-4e5e-8c67-88748d06d4e9_jpg.rf.50d3b636e87c9f44f3b15a92c67d682a.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5475,
+      "probabilities": {
+        "dirty": 0.5475,
+        "clean": 0.4525
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5121,
+      "probabilities": {
+        "damaged": 0.5121,
+        "intact": 0.4879
+      }
+    },
+    "overall_confidence": 0.5298,
+    "image_file": "204_101_20_06dbea73-291d-40f8-aff6-a0c48a21f159_jpg.rf.2e8cf4a29647737c987691b95357a429.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "clean",
+      "confidence": 0.5198,
+      "probabilities": {
+        "dirty": 0.4802,
+        "clean": 0.5198
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5505,
+      "probabilities": {
+        "damaged": 0.5505,
+        "intact": 0.4495
+      }
+    },
+    "overall_confidence": 0.5352,
+    "image_file": "204_101_20_07c7dbbc-a9c1-4e6a-9641-76df3d1b99fe_jpg.rf.476768b1315b430ab832fe931fef5714.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5721,
+      "probabilities": {
+        "dirty": 0.5721,
+        "clean": 0.4279
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5252,
+      "probabilities": {
+        "damaged": 0.5252,
+        "intact": 0.4748
+      }
+    },
+    "overall_confidence": 0.5487,
+    "image_file": "204_101_20_07f101ac-c661-4397-a039-f8681727ad5f_jpg.rf.244dd55717293c53078b8e301aaf9c76.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.529,
+      "probabilities": {
+        "dirty": 0.529,
+        "clean": 0.471
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5331,
+      "probabilities": {
+        "damaged": 0.5331,
+        "intact": 0.4669
+      }
+    },
+    "overall_confidence": 0.531,
+    "image_file": "204_101_20_07f5670a-6166-4258-ad7c-f96a5ec90926_jpg.rf.6b6046fbb14bce911a39042397c5d679.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5393,
+      "probabilities": {
+        "dirty": 0.5393,
+        "clean": 0.4607
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5703,
+      "probabilities": {
+        "damaged": 0.5703,
+        "intact": 0.4297
+      }
+    },
+    "overall_confidence": 0.5548,
+    "image_file": "204_101_20_08bb9f34-4a7a-44d9-abc4-71fa657781c1_jpg.rf.76fdef911f6571d6c3c1a04e847a3aa1.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.6113,
+      "probabilities": {
+        "dirty": 0.6113,
+        "clean": 0.3887
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.528,
+      "probabilities": {
+        "damaged": 0.528,
+        "intact": 0.472
+      }
+    },
+    "overall_confidence": 0.5696,
+    "image_file": "204_101_20_08d45b2b-9045-4fef-8409-5f54e508a714_jpg.rf.3d231d2d8475ae51c73845e59a5ccf14.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5625,
+      "probabilities": {
+        "dirty": 0.5625,
+        "clean": 0.4375
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5314,
+      "probabilities": {
+        "damaged": 0.5314,
+        "intact": 0.4686
+      }
+    },
+    "overall_confidence": 0.547,
+    "image_file": "204_101_20_08f035a2-9b8a-456d-813a-8bc84096eda8_jpg.rf.430112332c60475efd394ffd283c9d92.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5299,
+      "probabilities": {
+        "dirty": 0.5299,
+        "clean": 0.4701
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5348,
+      "probabilities": {
+        "damaged": 0.5348,
+        "intact": 0.4652
+      }
+    },
+    "overall_confidence": 0.5323,
+    "image_file": "204_101_20_08fb4a3f-aeda-4de6-84dc-fdbf5085eb85_jpg.rf.f9747325361bc98f8967f3c2fe067ac9.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "clean",
+      "confidence": 0.5176,
+      "probabilities": {
+        "dirty": 0.4824,
+        "clean": 0.5176
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5127,
+      "probabilities": {
+        "damaged": 0.5127,
+        "intact": 0.4873
+      }
+    },
+    "overall_confidence": 0.5151,
+    "image_file": "204_101_20_0a17037f-b4ec-4936-9d9f-99a546ce9543_jpg.rf.b1c0a11415f799648c14ebbb11b67e92.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5731,
+      "probabilities": {
+        "dirty": 0.5731,
+        "clean": 0.4269
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5112,
+      "probabilities": {
+        "damaged": 0.5112,
+        "intact": 0.4888
+      }
+    },
+    "overall_confidence": 0.5421,
+    "image_file": "204_101_20_0a78dcea-8023-4418-94d7-95330ebeef08_JPG_jpg.rf.c2fe67a2a504878b508bbb62d336f0f5.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.576,
+      "probabilities": {
+        "dirty": 0.576,
+        "clean": 0.424
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5262,
+      "probabilities": {
+        "damaged": 0.5262,
+        "intact": 0.4738
+      }
+    },
+    "overall_confidence": 0.5511,
+    "image_file": "204_101_20_0ade5480-b10a-40f1-9bd4-b1394ce286f7_jpg.rf.ebbe06f4e32a3313331dfa5a8b4b84f9.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5259,
+      "probabilities": {
+        "dirty": 0.5259,
+        "clean": 0.4741
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.545,
+      "probabilities": {
+        "damaged": 0.545,
+        "intact": 0.455
+      }
+    },
+    "overall_confidence": 0.5354,
+    "image_file": "204_101_20_0b111e45-9c2b-46bd-83c3-d7d7ba8053ab_jpg.rf.86b2b17a6b4fe72dd60e9427c79a72b2.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5591,
+      "probabilities": {
+        "dirty": 0.5591,
+        "clean": 0.4409
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5156,
+      "probabilities": {
+        "damaged": 0.5156,
+        "intact": 0.4844
+      }
+    },
+    "overall_confidence": 0.5374,
+    "image_file": "204_101_20_0c6cfa69-c7ba-4db7-9f61-f9a14a1b7af6_jpg.rf.537c5fceee8574834d9e5d3c60137411.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5788,
+      "probabilities": {
+        "dirty": 0.5788,
+        "clean": 0.4212
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5602,
+      "probabilities": {
+        "damaged": 0.5602,
+        "intact": 0.4398
+      }
+    },
+    "overall_confidence": 0.5695,
+    "image_file": "23_jpg.rf.63c22b18b51312b3d8c27f806e8d464d.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5954,
+      "probabilities": {
+        "dirty": 0.5954,
+        "clean": 0.4046
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5433,
+      "probabilities": {
+        "damaged": 0.5433,
+        "intact": 0.4567
+      }
+    },
+    "overall_confidence": 0.5693,
+    "image_file": "47_jpg.rf.76401d628e317c1233bbbd79b0e50d97.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.571,
+      "probabilities": {
+        "dirty": 0.571,
+        "clean": 0.429
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.565,
+      "probabilities": {
+        "damaged": 0.565,
+        "intact": 0.435
+      }
+    },
+    "overall_confidence": 0.568,
+    "image_file": "50_jpg.rf.2599241fce63b00b3b4777903e62fb89.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5721,
+      "probabilities": {
+        "dirty": 0.5721,
+        "clean": 0.4279
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5747,
+      "probabilities": {
+        "damaged": 0.5747,
+        "intact": 0.4253
+      }
+    },
+    "overall_confidence": 0.5734,
+    "image_file": "52_jpg.rf.0b358777c8fddc4d5c60cfaa98cfafe5.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5576,
+      "probabilities": {
+        "dirty": 0.5576,
+        "clean": 0.4424
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5412,
+      "probabilities": {
+        "damaged": 0.5412,
+        "intact": 0.4588
+      }
+    },
+    "overall_confidence": 0.5494,
+    "image_file": "64_jpg.rf.db11d7504df13a16ec6d2b6163292121.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5744,
+      "probabilities": {
+        "dirty": 0.5744,
+        "clean": 0.4256
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5697,
+      "probabilities": {
+        "damaged": 0.5697,
+        "intact": 0.4303
+      }
+    },
+    "overall_confidence": 0.572,
+    "image_file": "69_jpg.rf.5ef44863b42cd16a4fe7779900ed1a9e.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5208,
+      "probabilities": {
+        "dirty": 0.5208,
+        "clean": 0.4792
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5406,
+      "probabilities": {
+        "damaged": 0.5406,
+        "intact": 0.4594
+      }
+    },
+    "overall_confidence": 0.5307,
+    "image_file": "7_jpg.rf.6277a6dbd21801bb6c7040819aa01e2e.jpg"
+  },
+  {
+    "cleanliness": {
+      "prediction": "dirty",
+      "confidence": 0.5702,
+      "probabilities": {
+        "dirty": 0.5702,
+        "clean": 0.4298
+      }
+    },
+    "damage": {
+      "prediction": "damaged",
+      "confidence": 0.5348,
+      "probabilities": {
+        "damaged": 0.5348,
+        "intact": 0.4652
+      }
+    },
+    "overall_confidence": 0.5525,
+    "image_file": "93_jpg.rf.8ff0811fdd9c1fca88435ada04943b5c.jpg"
+  }
+]
